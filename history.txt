@@ -1,0 +1,4 @@
+
+Host: www.google.com - Average Latency: 109.4 ms.
+Host: www.google.com - Average Latency: 114.0 ms.
+Host: www.facebook.com - Average Latency: 75.4 ms.
